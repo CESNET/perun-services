@@ -33,7 +33,8 @@ function process {
 		fi
 
 		# Get information about existence of home directory of this user
-		DST_HOME_DIR=`eval echo "~$USER_NAME"`;
+		# Look up the home dir in the password database; never eval the login name
+		DST_HOME_DIR=$(getent passwd "$USER_NAME" | cut -d: -f6);
 		if [ ! -d "$DST_HOME_DIR" ]; then
 			log_msg_without_exit E_HOME_DIR_NOT_EXISTS
 			ERROR=1
