@@ -32,7 +32,9 @@ function process {
 		USER=$(basename "$USER_FILE")
 		FROM_PERUN_AUTHORIZED_KEYS="$FROM_PERUN_DIR/$USER"
 
-		HOME_DIR=`eval "echo ~$USER"`
+		# Look up the home dir in the password database; never eval the login name
+		# (logins may contain shell metacharacters like backticks).
+		HOME_DIR=$(getent passwd "$USER" | cut -d: -f6)
 		catch_error E_NO_HOME [ -d "$HOME_DIR" ]
 
 		SSH_DIR="$HOME_DIR/.ssh/"
