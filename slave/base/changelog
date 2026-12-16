@@ -1,3 +1,9 @@
+perun-slave-base (3.1.28) stable; urgency=high
+
+  * do not eval stderr suffix when error logging (RCE risk)
+
+ -- David Flor <flor@ics.muni.cz>  Wed, 16 Dec 2026 10:36:28 +0200
+
 perun-slave-base (3.1.27) stable; urgency=low
 
   * Fix log_msg so only true error codes exit, restoring the original
