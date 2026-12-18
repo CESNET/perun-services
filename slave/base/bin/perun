@@ -114,10 +114,15 @@ function _log_msg_impl() {
     local RAW_TEXT="${_error_ref[1]}"
 
     local SUFFIX=${2:+" ($2)"}
-    local COMBINED_TEXT="${RAW_TEXT}${SUFFIX}"
 
+    # Evaluate only the message template (developer-controlled text with ${VAR}
+    # placeholders). The captured stderr suffix must NEVER pass through eval:
+    # failing commands echo attacker-controlled input (usernames, paths, ...)
+    # back into their error output and eval would execute any $(...) / backticks
+    # / quotes it contains (root RCE on the destination host).
     local TEXT
-    TEXT=$(eval echo "\"${COMBINED_TEXT}\"")
+    TEXT=$(eval echo "\"${RAW_TEXT}\"")
+    TEXT="${TEXT}${SUFFIX}"
     TEXT="${TEXT:-Unknown error $1}"
 
     local TIME
