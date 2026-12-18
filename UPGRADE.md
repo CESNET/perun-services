@@ -1,5 +1,20 @@
 Upgrade notes
 
+## [18.1.0](https://gitlab.ics.muni.cz/perun/perun-idm/perun-services/compare/v18.0.1...v18.1.0) (2026-12-18)
+
+
+### Features
+
+* **passwd:** no unprintable chars in username ([1b35e52](https://gitlab.ics.muni.cz/perun/perun-idm/perun-services/commit/1b35e5281b490c21b1794d9f19a5389f01949687))
+
+
+### Bug Fixes
+
+* disallow file/ftp protocol URL destinations ([4f137f9](https://gitlab.ics.muni.cz/perun/perun-idm/perun-services/commit/4f137f97ef9572412a8dfe031e631ed79bdc0381))
+* do not eval stderr suffix when error logging ([07b57a9](https://gitlab.ics.muni.cz/perun/perun-idm/perun-services/commit/07b57a95edbc2fa62a801c2b6486646465e2f210))
+* **sshkeys_generic:** changelog ([9a1de57](https://gitlab.ics.muni.cz/perun/perun-idm/perun-services/commit/9a1de575bbbfbdb8719ccde1587dc241d6f34871))
+* **sshkeys:** get home of user from password db ([b9de181](https://gitlab.ics.muni.cz/perun/perun-idm/perun-services/commit/b9de181a8d2dced14a20744dcd3ef03dca778291))
+
 ## [18.0.1](https://gitlab.ics.muni.cz/perun/perun-idm/perun-services/compare/v18.0.0...v18.0.1) (2026-11-19)
 
 
