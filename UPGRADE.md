@@ -1,5 +1,12 @@
 Upgrade notes
 
+## [18.1.1](https://gitlab.ics.muni.cz/perun/perun-idm/perun-services/compare/v18.1.0...v18.1.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* removed gssapi command-line options from ssh provisioning ([2e68329](https://gitlab.ics.muni.cz/perun/perun-idm/perun-services/commit/2e68329e2a65f6647d387cea3baab648fad68880))
+
 ## [18.1.0](https://gitlab.ics.muni.cz/perun/perun-idm/perun-services/compare/v18.0.1...v18.1.0) (2026-12-18)
 
 
