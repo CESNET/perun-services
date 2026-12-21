@@ -191,10 +191,6 @@ class SshTransport(Transport):
             "-o",
             "StrictHostKeyChecking=no",
             "-o",
-            "GSSAPIAuthentication=no",
-            "-o",
-            "GSSAPIKeyExchange=no",
-            "-o",
             "ConnectTimeout=5",
         ]
 
